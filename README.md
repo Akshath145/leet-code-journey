@@ -71,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/Akshath145/leet-code-journey/tree/main/0001-two-sum/) | Easy |
 | [0049-group-anagrams](https://github.com/Akshath145/leet-code-journey/tree/main/0049-group-anagrams/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/Akshath145/leet-code-journey/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0133-clone-graph](https://github.com/Akshath145/leet-code-journey/tree/main/0133-clone-graph/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Akshath145/leet-code-journey/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Akshath145/leet-code-journey/tree/main/0146-lru-cache/) | Medium |
 | [0217-contains-duplicate](https://github.com/Akshath145/leet-code-journey/tree/main/0217-contains-duplicate/) | Easy |
@@ -161,6 +162,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Akshath145/leet-code-journey/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0133-clone-graph](https://github.com/Akshath145/leet-code-journey/tree/main/0133-clone-graph/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Akshath145/leet-code-journey/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Akshath145/leet-code-journey/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0200-number-of-islands](https://github.com/Akshath145/leet-code-journey/tree/main/0200-number-of-islands/) | Medium |
@@ -220,6 +222,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0133-clone-graph](https://github.com/Akshath145/leet-code-journey/tree/main/0133-clone-graph/) | Medium |
 | [0200-number-of-islands](https://github.com/Akshath145/leet-code-journey/tree/main/0200-number-of-islands/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/Akshath145/leet-code-journey/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0684-redundant-connection](https://github.com/Akshath145/leet-code-journey/tree/main/0684-redundant-connection/) | Medium |
@@ -233,5 +236,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0133-clone-graph](https://github.com/Akshath145/leet-code-journey/tree/main/0133-clone-graph/) | Medium |
 | [0684-redundant-connection](https://github.com/Akshath145/leet-code-journey/tree/main/0684-redundant-connection/) | Medium |
 <!---LeetCode Topics End-->
