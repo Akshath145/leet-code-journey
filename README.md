@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0417-pacific-atlantic-water-flow](https://github.com/Akshath145/leet-code-journey/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Akshath145/leet-code-journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0733-flood-fill](https://github.com/Akshath145/leet-code-journey/tree/main/0733-flood-fill/) | Easy |
+| [0997-find-the-town-judge](https://github.com/Akshath145/leet-code-journey/tree/main/0997-find-the-town-judge/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Akshath145/leet-code-journey/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Akshath145/leet-code-journey/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Akshath145/leet-code-journey/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
@@ -80,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/Akshath145/leet-code-journey/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Akshath145/leet-code-journey/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Akshath145/leet-code-journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0997-find-the-town-judge](https://github.com/Akshath145/leet-code-journey/tree/main/0997-find-the-town-judge/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -244,6 +246,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/Akshath145/leet-code-journey/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Akshath145/leet-code-journey/tree/main/0210-course-schedule-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/Akshath145/leet-code-journey/tree/main/0684-redundant-connection/) | Medium |
+| [0997-find-the-town-judge](https://github.com/Akshath145/leet-code-journey/tree/main/0997-find-the-town-judge/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
