@@ -173,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0417-pacific-atlantic-water-flow](https://github.com/Akshath145/leet-code-journey/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0684-redundant-connection](https://github.com/Akshath145/leet-code-journey/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/Akshath145/leet-code-journey/tree/main/0733-flood-fill/) | Easy |
+| [0841-keys-and-rooms](https://github.com/Akshath145/leet-code-journey/tree/main/0841-keys-and-rooms/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -233,6 +234,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0417-pacific-atlantic-water-flow](https://github.com/Akshath145/leet-code-journey/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0684-redundant-connection](https://github.com/Akshath145/leet-code-journey/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/Akshath145/leet-code-journey/tree/main/0733-flood-fill/) | Easy |
+| [0841-keys-and-rooms](https://github.com/Akshath145/leet-code-journey/tree/main/0841-keys-and-rooms/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -246,6 +248,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/Akshath145/leet-code-journey/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Akshath145/leet-code-journey/tree/main/0210-course-schedule-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/Akshath145/leet-code-journey/tree/main/0684-redundant-connection/) | Medium |
+| [0841-keys-and-rooms](https://github.com/Akshath145/leet-code-journey/tree/main/0841-keys-and-rooms/) | Medium |
 | [0997-find-the-town-judge](https://github.com/Akshath145/leet-code-journey/tree/main/0997-find-the-town-judge/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
